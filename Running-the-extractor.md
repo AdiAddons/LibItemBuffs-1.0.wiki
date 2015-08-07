@@ -15,7 +15,7 @@ Ensure the directory where you installed it in the PATH variable.
     cd extractor
     php ./composer.phar install
 
-## Usages
+## Usage
 
     php extractor.php
 
