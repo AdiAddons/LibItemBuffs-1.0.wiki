@@ -6,7 +6,7 @@ The extractor is written in PHP and uses composer to .
 
 ### Install PHP
 
-Gets a version of PHP 5.3.3 of higher from http://www.php.net/downloads.php (for Windows, this works with a x86 NTS version).
+Gets a version of PHP 5.3.3 of higher from http://www.php.net/downloads.php (for Windows, this works with a x86 NTS version ; do not forget the get a VRC redist).
 
 Ensure the directory where you installed it in the PATH variable.
 
